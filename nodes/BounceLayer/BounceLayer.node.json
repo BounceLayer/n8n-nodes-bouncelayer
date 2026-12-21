@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-bouncelayer.bounceLayer",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Sales", "Utility"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://bouncelayer.com/integrations/n8n"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://bouncelayer.com/integrations/n8n"
+			}
+		]
+	}
+}
