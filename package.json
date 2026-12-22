@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-bouncelayer",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Verify email addresses in n8n with BounceLayer: valid, invalid, catch-all, disposable and unknown, with a plain reason. Unknown results are free.",
 	"license": "MIT",
 	"homepage": "https://bouncelayer.com/integrations/n8n",
